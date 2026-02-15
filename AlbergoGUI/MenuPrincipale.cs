@@ -10,14 +10,9 @@ namespace AlbergoGUI
             InitializeComponent();
         }
 
-        private void frmMenuPrincipale_Load(object sender, EventArgs e)
-        {
-            lstMenuPrincipale.DataSource = Albergo;
-        }
-
         private void btnAggiungiPrenotazione_Click(object sender, EventArgs e)
         {
-            var dialogAggiungi = new AggiungiPrenotazione();
+            var dialogAggiungi = new AggiungiPrenotazione(Albergo);
             dialogAggiungi.ShowDialog();
         }
 
@@ -26,11 +21,11 @@ namespace AlbergoGUI
             if (Albergo.Count == 0)
             {
                 MessageBox.Show("Non ci sono prenotazioni da cercare",
-                    "ERRORE", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
+                    "Errore", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                // return;
             }
 
-            var dialogCerca = new CercaPrenotazione();
+            var dialogCerca = new CercaPrenotazione(Albergo);
             dialogCerca.ShowDialog();
         }
     }

@@ -8,8 +8,8 @@
         public string Citta { get; set; }
         public string Provincia { get; set; }
         public string Email { get; set; }
-        public uint NumeroTelefono { get; set; }
-        public uint NumeroCellulare { get; set; }
+        public Int64 NumeroTelefono { get; set; }
+        public Int64 NumeroCellulare { get; set; }
 
         public override string ToString()
         {

@@ -12,6 +12,7 @@ public class Prenotazione
     public float Caparra { get; set; }
     public float TariffaApplicata { get; set; }
     public Trattamento Trattamento { get; set; }
+    public List<Servizio> Servizi { get; set; } = new List<Servizio>();
 
     public override string ToString()
     {

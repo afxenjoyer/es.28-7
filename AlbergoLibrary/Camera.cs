@@ -8,11 +8,7 @@ public class Camera
 
     public override string ToString()
     {
-        if (TipoCamera == TipoCamera.Singola)
-        {
-            return $"Numero Camera:{NumeroCamera} Descrizione:{Descrizione} Tipo Camera:Singola";
-        }
-        return $"Numero Camera:{NumeroCamera} Descrizione:{Descrizione} Tipo Camera:Doppia";
+        return $"Numero Camera:{NumeroCamera} Descrizione:{Descrizione} Tipo Camera:{TipoCamera}";
     }
 }
 

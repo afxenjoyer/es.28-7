@@ -134,12 +134,20 @@ void AggiungiPrenotazione()
         Console.WriteLine("ERRORE: L'input inserito non è una data");
     }
 
-    Console.WriteLine("Inserisci il numero della prenotazione");
-    int numPrenotazione;
-    while (!int.TryParse(Console.ReadLine(), out numPrenotazione))
+    int numPrenotazione = 1;
+    foreach (var prenotazione in albergo)
     {
-        Console.WriteLine("ERRORE: L'input inserito non è un numero");
+        if (prenotazione.Anno == dataPrenotazione.Year)
+        {
+            numPrenotazione++;
+        }
     }
+
+    //Console.WriteLine("Inserisci il numero della prenotazione");
+    //while (!int.TryParse(Console.ReadLine(), out numPrenotazione))
+    //{
+    //    Console.WriteLine("ERRORE: L'input inserito non è un numero");
+    //}
 
     Console.WriteLine("Inserisci la data di check-in");
     var dataCheckInPrenotazione = new DateTime();
@@ -195,7 +203,7 @@ void AggiungiPrenotazione()
         trattamentoPrenotazione = Trattamento.MezzaPensione;
     }
 
-    var prenotazione = new Prenotazione()
+    var prenotazioneDaAggiungere = new Prenotazione()
     {
         Cliente = clientePrenotazione,
         CameraPrenotata = cameraPrenotazione,
@@ -207,9 +215,9 @@ void AggiungiPrenotazione()
         Caparra = caparraPrenotazione,
         Trattamento = trattamentoPrenotazione,
     };
-    prenotazione.CalcolaTariffaPrenotazione();
+    prenotazioneDaAggiungere.CalcolaTariffaPrenotazione();
 
-    albergo.Add(prenotazione);
+    albergo.Add(prenotazioneDaAggiungere);
     Console.WriteLine("La prenotazione è stata aggiunta\n");
 }
 

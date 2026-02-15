@@ -31,7 +31,6 @@
             lblMenuPrincipale = new Label();
             btnAggiungiPrenotazione = new Button();
             btnCercaPrenotazione = new Button();
-            lstMenuPrincipale = new ListBox();
             SuspendLayout();
             // 
             // lblMenuPrincipale
@@ -48,7 +47,7 @@
             // 
             btnAggiungiPrenotazione.Location = new Point(12, 65);
             btnAggiungiPrenotazione.Name = "btnAggiungiPrenotazione";
-            btnAggiungiPrenotazione.Size = new Size(264, 23);
+            btnAggiungiPrenotazione.Size = new Size(411, 23);
             btnAggiungiPrenotazione.TabIndex = 1;
             btnAggiungiPrenotazione.Text = "Aggiungi Prenotazione";
             btnAggiungiPrenotazione.UseVisualStyleBackColor = true;
@@ -58,33 +57,22 @@
             // 
             btnCercaPrenotazione.Location = new Point(12, 94);
             btnCercaPrenotazione.Name = "btnCercaPrenotazione";
-            btnCercaPrenotazione.Size = new Size(264, 23);
+            btnCercaPrenotazione.Size = new Size(411, 23);
             btnCercaPrenotazione.TabIndex = 2;
             btnCercaPrenotazione.Text = "Cerca Prenotazione";
             btnCercaPrenotazione.UseVisualStyleBackColor = true;
             btnCercaPrenotazione.Click += btnCercaPrenotazione_Click;
             // 
-            // lstMenuPrincipale
-            // 
-            lstMenuPrincipale.FormattingEnabled = true;
-            lstMenuPrincipale.ItemHeight = 15;
-            lstMenuPrincipale.Location = new Point(286, 65);
-            lstMenuPrincipale.Name = "lstMenuPrincipale";
-            lstMenuPrincipale.Size = new Size(137, 124);
-            lstMenuPrincipale.TabIndex = 3;
-            // 
             // frmMenuPrincipale
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(435, 193);
-            Controls.Add(lstMenuPrincipale);
+            ClientSize = new Size(435, 143);
             Controls.Add(btnCercaPrenotazione);
             Controls.Add(btnAggiungiPrenotazione);
             Controls.Add(lblMenuPrincipale);
             Name = "frmMenuPrincipale";
             Text = "Gestore Albergo";
-            Load += this.frmMenuPrincipale_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -94,6 +82,5 @@
         private Label lblMenuPrincipale;
         private Button btnAggiungiPrenotazione;
         private Button btnCercaPrenotazione;
-        private ListBox lstMenuPrincipale;
     }
 }
